@@ -1,0 +1,27 @@
+names:
+- Melanotaenia nigrans
+- Oxyeleotris lineolata
+- Glossogobius spp.
+- Glossamia aprion
+- Amniataba percoides
+- Liza ordensis
+- Leiopotherapon unicolor
+- Melanotaenia splendida inornata
+- Toxotes chatareus
+- Scleropages jardinii
+- Nematalosa erebi
+- Neosilurus spp.
+- Lates calcarifer
+- Ambassis agrammus
+- Ambassis macleayi
+- Mogurnda mogurnda
+- Denariusa bandata
+- Sycomistes butleri
+- Craterocephalus stramineus
+- Hephaestus fuliginosus
+- Neoarius spp.
+- Strongylura krefftii
+nc: 22
+path: /content/kakadu_yolo
+train: images/train
+val: images/val
